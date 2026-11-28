@@ -8,3 +8,7 @@ de despesa sem apagar o histórico anterior.
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+
+with open("despesas_viagem.txt", "a", encoding= "utf-8") as arquivo:
+    linha=("Despesas a mais: (água,comida,aluguel)\n")
+    arquivo=arquivo.write(linha)
